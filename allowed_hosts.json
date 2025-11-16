@@ -1,0 +1,25 @@
+{
+  "allowed_hosts": [
+    "youtube.com",
+    "www.youtube.com",
+    "youtu.be",
+    "vimeo.com",
+    "www.vimeo.com",
+    "dailymotion.com",
+    "www.dailymotion.com",
+    "reddit.com",
+    "www.reddit.com",
+    "soundcloud.com",
+    "www.soundcloud.com",
+    "archive.org",
+    "www.archive.org"
+  ],
+  "allowed_extractors": [
+    "youtube",
+    "vimeo",
+    "dailymotion",
+    "reddit",
+    "soundcloud",
+    "archiveorg"
+  ]
+}
